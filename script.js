@@ -277,7 +277,7 @@
     'Taste-testing jokes on the intern…', 'Waiting for the sauce to get saucy…', 'Burning the first draft (on purpose)…'
   ];
   let cookIndex = 0;
-  setInterval(() => {
+  if (cookingStatus) setInterval(() => {
     if (document.hidden) return;
     cookingStatus.style.opacity = 0;
     setTimeout(() => {
@@ -374,6 +374,31 @@
     mascot.classList.add('talking');
     talkTimer = setTimeout(() => mascot.classList.remove('talking'), 3500);
   }, 2500);
+
+  /* ---------- Videos: tabs + click-to-play ---------- */
+  const embed = (host, src, label) => {
+    const f = document.createElement('iframe');
+    f.src = src;
+    f.title = label;
+    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+    f.allowFullscreen = true;
+    host.replaceWith(f);
+  };
+  $$('.yt[data-id]').forEach(btn => btn.addEventListener('click', () =>
+    embed(btn, `https://www.youtube-nocookie.com/embed/${btn.dataset.id}?autoplay=1&rel=0`, btn.getAttribute('aria-label'))));
+  $$('.yt-frame').forEach(frame => {
+    const btn = $('.yt', frame);
+    btn.addEventListener('click', () =>
+      embed(btn, `https://www.youtube-nocookie.com/embed/videoseries?list=${frame.dataset.playlist}&autoplay=1&rel=0`, 'Latest uploads'));
+  });
+  const tabs = $$('.tabs [role="tab"]');
+  tabs.forEach(tab => tab.addEventListener('click', () => {
+    tabs.forEach(t => {
+      const on = t === tab;
+      t.setAttribute('aria-selected', String(on));
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+  }));
 
   /* ---------- Easter egg: type "vibey" ---------- */
   const secret = 'vibey';
