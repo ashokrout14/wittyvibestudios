@@ -1,138 +1,260 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="description" content="WittyVibe Studios is your go-to destination for hilarious videos, short films, and studio songs that bring the funny to your screen. Come for the laughs, stay for the vibes!" />
-<meta name="keywords" content="WittyVibe Studios, comedy videos, short films, funny content, music, entertainment, studio songs" />
-<meta name="author" content="WittyVibe Studios" />
-<meta name="robots" content="index, follow" />
-<link rel="icon" href="favicon.ico" type="image/x-icon" />
-
-
-<!-- Open Graph (for social media previews) -->
-<meta property="og:title" content="WittyVibe Studios | Comedy, Videos & Music" />
-<meta property="og:description" content="Hilarious comedy videos, short films, and fun music from WittyVibe Studios. Watch, laugh, and vibe with us!" />
-<meta property="og:image" content="https://www.wittyvibestudios.com/logo.PNG" />
-<meta property="og:url" content="https://www.wittyvibestudios.com" />
-<meta property="og:type" content="website" />
-
-<!-- Twitter Card -->
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="WittyVibe Studios | Comedy, Videos & Music" />
-<meta name="twitter:description" content="Hilarious comedy videos, short films, and fun music from WittyVibe Studios." />
-<meta name="twitter:image" content="https://www.wittyvibestudios.com/logo.PNG" />
-
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>WittyVibe Studios | Comedy, Videos & Music</title>
-  <link rel="stylesheet" href="styles.css?v=1.0" />
-   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5888451343390828"
+  <meta name="description" content="WittyVibe Studios is your go-to destination for hilarious videos, short films, and studio songs that bring the funny to your screen. Come for the laughs, stay for the vibes!" />
+  <meta name="keywords" content="WittyVibe Studios, comedy videos, short films, funny content, music, entertainment, studio songs" />
+  <meta name="author" content="WittyVibe Studios" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#ff5e57" />
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+
+  <!-- Open Graph (for social media previews) -->
+  <meta property="og:title" content="WittyVibe Studios | Comedy, Videos & Music" />
+  <meta property="og:description" content="Hilarious comedy videos, short films, and fun music from WittyVibe Studios. Watch, laugh, and vibe with us!" />
+  <meta property="og:image" content="https://www.wittyvibestudios.com/logo.PNG" />
+  <meta property="og:url" content="https://www.wittyvibestudios.com" />
+  <meta property="og:type" content="website" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="WittyVibe Studios | Comedy, Videos & Music" />
+  <meta name="twitter:description" content="Hilarious comedy videos, short films, and fun music from WittyVibe Studios." />
+  <meta name="twitter:image" content="https://www.wittyvibestudios.com/logo.PNG" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Caveat:wght@700&display=swap" />
+  <link rel="stylesheet" href="styles.css?v=2.0" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5888451343390828"
      crossorigin="anonymous"></script>
-  <script defer src="script.js?v=1.0"></script>
+  <script defer src="script.js?v=2.0"></script>
+  <link rel="preload" as="image" href="logo-600.webp" type="image/webp" />
 </head>
 <body>
-  <header>
+  <!-- Scroll progress -->
+  <div id="progress" aria-hidden="true"></div>
+
+  <!-- Sticky nav (slides in after the header) -->
+  <nav id="topbar" aria-label="Main">
+    <a href="#top" class="topbar-brand">
+      <img src="vibey-64.webp" alt="" width="32" height="32" />
+      <span>WittyVibe</span>
+    </a>
+    <button id="menuToggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="topbarLinks">☰</button>
+    <div id="topbarLinks" class="topbar-links">
+      <a href="#vibeysection">Vibey</a>
+      <a href="#about">About</a>
+      <a href="#work">Our Madness</a>
+      <a href="#team">Cast & Crew</a>
+      <a href="#contact">Ping Us 🤙</a>
+    </div>
+  </nav>
+
+  <header id="top">
     <div class="container">
-      <img src="logo.PNG" alt="WittyVibe Logo" class="logo" />
-      <h1 id="funny-title">We Make Funny Look Easy... But It's Not 😅🎬</h1>
+      <img src="logo-600.webp" width="600" height="600" fetchpriority="high" alt="WittyVibe Studios logo" class="logo" id="logo" title="Click me. I dare you." />
+      <h1 id="funny-title" aria-live="polite">We Make Funny Look Easy... But It's Not 😅🎬</h1>
       <p class="tagline">We shoot comedy. With cameras. Not guns. 🔫🚫</p>
-      <nav>
+      <nav class="hero-nav" aria-label="Sections">
         <a href="#about">About</a>
         <a href="#work">Our Madness</a>
         <a href="#team">Cast & Crew</a>
         <a href="#contact">Ping Us 🤙</a>
       </nav>
+      <p class="hint">Psst… click anywhere up here to throw a tomato 🍅</p>
     </div>
   </header>
-  <section id="vibeysection">
-  <div class="vibey-section">
-  <img src="vibey-tomato.png" alt="Vibey the Tomato" class="vibey-img" />
-  <div class="vibey-text">
-    <h2>Meet Vibey 🍅</h2>
-    <p>
-      “Hey hey hey! I’m Vibey — the only tomato with a mic and a mission!
-      I crack jokes, sing hooks, and occasionally star in pasta ads.”
-    </p>
-    <p class="quote">🎤 “Stay saucy, stay silly!”</p>
-  </div>
-  </div>
-</section>
 
-<section id="coming-soon">
-    <div class="container fade-in">
-      <h2>🚧 Something Funny Is Cooking! 🍳</h2>
-      <p>New surprises are coming soon! They're funnier than our team’s group chat and more mysterious than a script we haven't finished yet. 🤫😂</p>
-      <p>Stay tuned... or pretend you're busy. Either works.</p>
+  <section id="vibeysection">
+    <div class="vibey-section">
+      <button class="vibey-img-btn" id="vibeyPoke" aria-label="Poke Vibey">
+        <img src="vibey-320.webp" width="320" height="320" loading="lazy" alt="Vibey the Tomato" class="vibey-img" />
+      </button>
+      <div class="vibey-text">
+        <h2>Meet Vibey 🍅</h2>
+        <p>
+          “Hey hey hey! I’m Vibey — the only tomato with a mic and a mission!
+          I crack jokes, sing hooks, and occasionally star in pasta ads.”
+        </p>
+        <p class="quote">🎤 “Stay saucy, stay silly!”</p>
+      </div>
+    </div>
+
+    <!-- Joke machine -->
+    <div class="joke-machine fade-in">
+      <h3>🎰 Vibey's Joke Machine</h3>
+      <div class="joke-screen" aria-live="polite">
+        <p id="jokeDisplay">Press the button. Vibey is warming up his vocal cords… 🎤</p>
+      </div>
+      <div class="joke-controls">
+        <button id="jokeBtn" class="btn btn-primary">Hit me with a joke 🍅</button>
+      </div>
+      <div class="reactions" id="reactions" hidden>
+        <span>Rate it:</span>
+        <button class="react" data-react="lol" aria-label="Hilarious">😂</button>
+        <button class="react" data-react="meh" aria-label="Meh">😐</button>
+        <button class="react" data-react="groan" aria-label="Groan">🙄</button>
+      </div>
+      <p class="laugh-meter">Laughs collected on this device: <strong id="laughCount">0</strong> 😂</p>
     </div>
   </section>
-  <div id="jokePopup" class="hidden">
-    <p id="jokeText"></p>
-  </div>
+
+  <section id="coming-soon">
+    <div class="container fade-in">
+      <h2>🚧 Something Funny Is Cooking! <span class="pan" aria-hidden="true">🍳</span></h2>
+      <p>New surprises are coming soon! They're funnier than our team’s group chat and more mysterious than a script we haven't finished yet. 🤫😂</p>
+      <p>Stay tuned... or pretend you're busy. Either works.</p>
+      <div class="cooking-bar" aria-hidden="true"><div class="cooking-fill"></div></div>
+      <p class="cooking-status" id="cookingStatus">Chopping punchlines…</p>
+    </div>
+  </section>
 
   <section id="about">
     <div class="container fade-in">
       <h2>Who the Heck Are We?</h2>
       <p>We’re the fun factory behind hilarious videos, dramatic short films, studio bangers, and albums that’ll make your ears dance. 🎧💃</p>
+      <div class="stats">
+        <div class="stat"><span class="stat-num" data-count="100">0</span><span class="stat-suffix">%</span><span class="stat-label">Homemade chaos</span></div>
+        <div class="stat"><span class="stat-num" data-count="4">0</span><span class="stat-label">Ways we make noise</span></div>
+        <div class="stat"><span class="stat-num" data-count="1">0</span><span class="stat-label">Tomato with a mic</span></div>
+        <div class="stat"><span class="stat-num stat-inf">∞</span><span class="stat-label">Bad puns in stock</span></div>
+      </div>
     </div>
   </section>
 
   <section id="work">
     <div class="container fade-in">
       <h2>Our Madness</h2>
+      <p class="sub">Tap a card to peek behind the curtain. 👀</p>
       <div class="grid">
-        <div class="card"> <h3>😂 Comedy Videos</h3><p>Laughter is our cardio. You’re welcome.</p></div>
-        <div class="card"> <h3>🎬 Short Films</h3><p>Mini-movies with max drama (and zero budget sometimes).</p></div>
-        <div class="card"> <h3>🎤 Studio Songs</h3><p>Auto-tuned? Maybe. Good vibes? Always.</p></div>
-        <div class="card"> <h3>🎶 Albums</h3><p>Perfect for road trips, heartbreaks, and bathroom concerts.</p></div>
+        <div class="card flip" tabindex="0">
+          <div class="card-inner">
+            <div class="card-front"><span class="card-emoji">😂</span><h3>Comedy Videos</h3><p>Laughter is our cardio. You’re welcome.</p></div>
+            <div class="card-back"><p>Fun fact: most of our best takes happened when someone tripped over the tripod.</p><a class="card-cta" href="https://www.youtube.com/@WittyVibeStudios" target="_blank" rel="noopener">Watch on YouTube →</a></div>
+          </div>
+        </div>
+        <div class="card flip" tabindex="0">
+          <div class="card-inner">
+            <div class="card-front"><span class="card-emoji">🎬</span><h3>Short Films</h3><p>Mini-movies with max drama (and zero budget sometimes).</p></div>
+            <div class="card-back"><p>Our special effects budget is one torch and a very dramatic fan.</p><a class="card-cta" href="https://www.youtube.com/@WittyVibeStudios" target="_blank" rel="noopener">Watch on YouTube →</a></div>
+          </div>
+        </div>
+        <div class="card flip" tabindex="0">
+          <div class="card-inner">
+            <div class="card-front"><span class="card-emoji">🎤</span><h3>Studio Songs</h3><p>Auto-tuned? Maybe. Good vibes? Always.</p></div>
+            <div class="card-back"><p>Vibey insists on singing backup. We insist on the mute button.</p><a class="card-cta" href="https://www.youtube.com/@WittyVibeStudios" target="_blank" rel="noopener">Listen on YouTube →</a></div>
+          </div>
+        </div>
+        <div class="card flip" tabindex="0">
+          <div class="card-inner">
+            <div class="card-front"><span class="card-emoji">🎶</span><h3>Albums</h3><p>Perfect for road trips, heartbreaks, and bathroom concerts.</p></div>
+            <div class="card-back"><p>Certified bathroom-acoustics approved. Shower not included.</p><a class="card-cta" href="https://www.youtube.com/@WittyVibeStudios" target="_blank" rel="noopener">Listen on YouTube →</a></div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
-  
+
   <section id="team">
     <div class="container fade-in">
       <h2>Cast & Crew</h2>
       <p>We’re the geniuses behind the camera and in front of it (when the actors bail). 🎭</p>
+      <p class="sub">Hover (or tap) a role to see what it <em>really</em> means:</p>
+      <ul class="roles">
+        <li tabindex="0" data-truth="Says 'one more take' 47 times.">🎬 Directors</li>
+        <li tabindex="0" data-truth="Professional overthinkers of punchlines.">✍️ Writers</li>
+        <li tabindex="0" data-truth="Will cry on cue. Also off cue.">🎭 Actors</li>
+        <li tabindex="0" data-truth="Turns 3 hours of chaos into 3 minutes of gold.">✂️ Editors</li>
+        <li tabindex="0" data-truth="Holds the mic. Drops the mic. Picks it back up.">🎧 Sound Crew</li>
+        <li tabindex="0" data-truth="The most important job on set. No debate.">🍕 Chief Snack Officer</li>
+      </ul>
     </div>
   </section>
 
- <section id="contact">
-  <div class="container">
-    <h2>Contact Us</h2>
-    <p>Email: contact@wittyvibestudios.com</p>
-    <p>Phone: +91-8147172567</p>
-    <p>Address: 101 Unit, Oxford Towers, 139 HAL OLD AIRPORT ROAD, H.A.L II Stage, Bangalore, Bangalore North, Karnataka, India, 560008</p>
-    <p>Follow us on social media: Instagram, YouTube, Facebook</p>
-  </div>
-</section>
+  <section id="contact">
+    <div class="container fade-in">
+      <h2>Contact Us</h2>
+      <p>Got an idea, a collab, or a joke better than ours? (Unlikely, but try us.)</p>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <span class="contact-icon">📧</span>
+          <div>
+            <span class="contact-label">Email</span>
+            <a href="mailto:contact@wittyvibestudios.com">contact@wittyvibestudios.com</a>
+          </div>
+          <button class="copy-btn" data-copy="contact@wittyvibestudios.com" aria-label="Copy email">Copy</button>
+        </div>
+        <div class="contact-card">
+          <span class="contact-icon">📞</span>
+          <div>
+            <span class="contact-label">Phone</span>
+            <a href="tel:+918147172567">+91-8147172567</a>
+          </div>
+          <button class="copy-btn" data-copy="+91-8147172567" aria-label="Copy phone number">Copy</button>
+        </div>
+        <div class="contact-card wide">
+          <span class="contact-icon">📍</span>
+          <div>
+            <span class="contact-label">Address</span>
+            <a href="https://www.google.com/maps/search/?api=1&query=Oxford+Towers+139+HAL+Old+Airport+Road+Bangalore+560008" target="_blank" rel="noopener">101 Unit, Oxford Towers, 139 HAL Old Airport Road, H.A.L II Stage, Bangalore North, Karnataka, India, 560008</a>
+          </div>
+        </div>
+      </div>
 
+      <form id="contactForm" class="contact-form">
+        <h3>Send us a message ✉️</h3>
+        <div class="form-row">
+          <label>Your name<input type="text" name="name" required placeholder="Captain Funnybones" /></label>
+          <label>What's it about?
+            <select name="topic">
+              <option>Collab idea 🤝</option>
+              <option>Business enquiry 💼</option>
+              <option>Fan mail 💌</option>
+              <option>I have a joke 🤡</option>
+            </select>
+          </label>
+        </div>
+        <label>Message<textarea name="message" rows="4" required placeholder="Tell us everything. Dramatic pauses welcome."></textarea></label>
+        <button type="submit" class="btn btn-primary">Send it! 🚀</button>
+        <p class="form-note">This opens your email app with the message ready to go.</p>
+      </form>
 
-<footer>
-  <div class="container">
-    <p>&copy; 2025 WittyVibeStudios. We came. We shot. We edited. 🎥</p>
-    <a href="https://www.youtube.com/@WittyVibeStudios" target="_blank" class="subscribe-btn">Subscribe on YouTube</a>
-  </div>
-</footer>
+      <p class="socials">Follow us: <a href="https://www.youtube.com/@WittyVibeStudios" target="_blank" rel="noopener">YouTube</a> · Instagram · Facebook</p>
+    </div>
+  </section>
 
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year">2025</span> WittyVibeStudios. We came. We shot. We edited. 🎥</p>
+      <a href="https://www.youtube.com/@WittyVibeStudios" target="_blank" rel="noopener" class="subscribe-btn">Subscribe on YouTube</a>
+      <p class="secret">🤫 Secret: type <kbd>vibey</kbd> anywhere on this page.</p>
+    </div>
+  </footer>
 
   <!-- Mascot -->
-  <div id="mascot">
-  <p class="mascot-message">Vibey says hi! 🍅 Stay saucy!</p>
+  <button id="mascot" aria-label="Vibey the mascot. Click for a joke.">
+    <span class="mascot-message" id="mascotMessage">Vibey says hi! 🍅 Click me!</span>
+    <img src="vibey-320.webp" width="320" height="320" alt="" />
+  </button>
 
-    <img src="vibey-tomato.png" alt="Mascot" />
-    
+  <!-- Toast -->
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-logos">
+      <img src="logo-600.webp" width="600" height="600" alt="" class="spin-logo" />
+      <img src="vibey-320.webp" width="320" height="320" alt="" class="spin-logo" />
+    </div>
+    <p>Loading the laughs... hang tight! 🍅🎬</p>
+    <small>(click to skip)</small>
   </div>
-  
-<!-- Loader -->
-<div id="loader">
-  <div class="loader-logos">
-    <img src="logo.PNG" alt="WittyVibe Logo" class="spin-logo" />
-    <img src="vibey-tomato.png" alt="Vibey the Tomato" class="spin-logo" />
-  </div>
-  <p>Loading the laughs... hang tight! 🍅🎬</p>
-</div>
-<a href="https://www.youtube.com/@WittyVibeStudios" target="_blank" class="floating-subscribe">
-  🎥 Subscribe
-</a>
 
-
+  <a href="https://www.youtube.com/@WittyVibeStudios" target="_blank" rel="noopener" class="floating-subscribe">
+    🎥 Subscribe
+  </a>
 </body>
 </html>
