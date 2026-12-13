@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page not found | WittyVibe Studios</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Archivo+Black&family=Permanent+Marker&display=swap" />
+  <!-- Absolute paths: this page is shown for missing addresses at any depth -->
+  <link rel="stylesheet" href="/styles.css?v=3.1" />
+  <style>
+    body { min-height: 100vh; display: flex; flex-direction: column; }
+    header { flex: 1; display: flex; align-items: center; justify-content: center; cursor: default; padding-top: 5rem; }
+    header .container { width: 100%; }
+    .vibey-404 { width: 140px; margin: 0 auto; border-radius: 50%; background: var(--chalk); padding: 8px; }
+    .slate-fields {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      margin-top: 1.5rem; border-top: 2px solid var(--chalk);
+      font-family: 'Permanent Marker', cursive; color: var(--chalk);
+      font-size: 1.5rem; line-height: 1.1;
+    }
+    .slate-fields div { padding: 0.75rem 0.5rem; border-right: 2px solid var(--chalk); }
+    .slate-fields div:last-child { border-right: 0; }
+    .slate-fields span { display: block; font: 600 0.75rem/1.2 'Archivo', sans-serif; color: #a9a9a2; margin-bottom: 0.2rem; }
+    .hero-ctas { margin-top: 1.5rem; }
+    .lost-links { margin: 1.25rem 0 0; font-size: 0.95rem; color: #c9c9c2; }
+    .lost-links a { color: var(--tape); }
+    footer { padding: 1.5rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <img src="/vibey-320.webp" width="320" height="320" alt="Vibey the tomato, looking lost" class="vibey-404" />
+      <h1>Wrong take! This scene doesn't exist.</h1>
+      <p class="tagline">The page you're looking for was cut in the edit, or never shot.</p>
+
+      <div class="slate-fields" aria-hidden="true">
+        <div><span>Scene</span>404</div>
+        <div><span>Take</span>1</div>
+        <div><span>Director</span>Vibey</div>
+      </div>
+
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="/">Back to home</a>
+        <a class="btn btn-ghost" href="https://www.youtube.com/@WittyVibeStudios" target="_blank" rel="noopener">Watch Santu Nije on YouTube</a>
+      </div>
+
+      <p class="lost-links">Or jump to <a href="/#watch">videos</a>, <a href="/#music">music</a> or <a href="/#contact">contact</a>.</p>
+    </div>
+  </header>
+
+  <footer>
+    <p>&copy; <span id="year">2026</span> WittyVibeStudios. We came. We shot. We edited. 🎥</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
